@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tls-alpn-backend-cutover-validator"
+version = "1.0.0"
+description = "Deterministic TLS ALPN/SNI/certificate/backend-generation cutover validator"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["tls_alpn_backend_cutover_validator*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
